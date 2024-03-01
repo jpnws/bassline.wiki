@@ -1,6 +1,6 @@
 # Notes
 
-> Environment: WSL Ubuntu
+> Environment: WSL Ubuntu LTS v22
 
 ## Install Bun on WSL Ubuntu w/ Bash
 
@@ -9,6 +9,12 @@
 3. `curl -fsSL https://bun.sh/install | bash`
 4. `source /home/uname/.bashrc`
 5. `bun`
+
+## Change WSL user password
+
+1. `wsl -u root` on Windows Terminal.
+2. `passwd <username>` - `<username>` = ubuntu username
+3. Type in new password.
 
 ## Git checkout and pull from origin
 
@@ -31,3 +37,13 @@
 2. `curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.7/install.sh | bash`
 3. `source ~/.bashrc`
 4. `nvm install --lts`
+
+## Set up postgres
+
+1. `sudo apt install postgresql`
+2. `sudo service postgresql start
+3. `sudo -u postgres psql`
+
+```bash
+postgres=# ALTER USER postgres PASSWORD '<postgres-password>';
+```
