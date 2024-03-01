@@ -2,22 +2,23 @@
 
 ## Install Bun on Linux w/ Bash
 
-`sudo apt update`
-
-`sudo apt install zip`
-
-`curl -fsSL https://bun.sh/install | bash`
-
-`source /home/uname/.bashrc`
-
-`bun`
+1. `sudo apt update`
+2. `sudo apt install zip`
+3. `curl -fsSL https://bun.sh/install | bash`
+4. `source /home/uname/.bashrc`
+5. `bun`
 
 ## Git checkout and pull from origin
 
-`git checkout <branch>`
-
-`git pull origin <branch>`
+1. `git checkout <branch>`
+2. `git pull origin <branch>`
 
 ## Create a new git branch
 
-`git checkout -b <new-feature>`
+1. `git checkout -b <new-feature>`
+
+## Git status, add, and commit
+
+1. `git status`
+2. `git add <some-file>`
+3. `git commit`
