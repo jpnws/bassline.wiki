@@ -47,3 +47,9 @@
 ```
 postgres=# ALTER USER postgres PASSWORD '<postgres-password>';
 ```
+
+## Postgres Commands inside `psql` prompt
+
+1. `\q` to quit prompt.
+2. `\l` to list all databases.
+3. `\c <db-name>` to switch DB to `<db-name>`.
