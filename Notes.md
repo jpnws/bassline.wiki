@@ -41,7 +41,7 @@
 ## Set up postgres
 
 1. `sudo apt install postgresql`
-2. `sudo service postgresql start
+2. `sudo service postgresql start`
 3. `sudo -u postgres psql`
 
 ```
