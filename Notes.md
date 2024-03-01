@@ -1,6 +1,6 @@
 # Notes
 
-## Install Bun on Linux w/ Bash
+## Install Bun on WSL Ubuntu w/ Bash
 
 1. `sudo apt update`
 2. `sudo apt install zip`
