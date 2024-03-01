@@ -9,16 +9,17 @@ sudo apt update
 sudo apt install git
 git --version
 
+# Set default branch, user.name, user.email
 git config --global init.defaultBranch main
 git config --global user.name "<your-name-on-github>"
 git config --global user.email "<your-email-address-on-github>"
 
-# For global config
+# confirm global config
 git config --global --get user.name
 git config --global --get user.email
 git config --global --get init.defaultBranch
 
-# For local config
+# confirm local config
 git config --local --get user.name
 git config --local --get user.email
 git config --local --get init.defaultBranch
