@@ -39,6 +39,11 @@ git config --local --get init.defaultBranch
 2. `passwd <username>` - `<username>` = ubuntu username
 3. Type in new password.
 
+## List all git branches
+
+`git branch -r` - remote branches
+`git branch -a` - local & remote branches
+
 ## Git checkout and pull from origin
 
 1. `git checkout <branch>`
