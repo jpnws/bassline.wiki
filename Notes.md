@@ -1,12 +1,16 @@
 # Notes
 
-## Install Bun
+## Install Bun on Linux w/ Bash
 
 `sudo apt update`
 
 `sudo apt install zip`
 
 `curl -fsSL https://bun.sh/install | bash`
+
+`source /home/uname/.bashrc`
+
+`bun`
 
 ## Git checkout and pull from origin
 
