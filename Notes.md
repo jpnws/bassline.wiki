@@ -44,6 +44,10 @@ git config --local --get init.defaultBranch
 `git branch -r` - remote branches
 `git branch -a` - local & remote branches
 
+## Pull remote branch into local
+
+`git pull origin <remote-branch>`
+
 ## Git checkout and pull from origin
 
 1. `git checkout <branch>`
