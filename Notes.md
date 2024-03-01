@@ -19,7 +19,7 @@ git config --global --get user.name
 git config --global --get user.email
 git config --global --get init.defaultBranch
 
-# confirm local config
+# confirm local config (execute this inside a repo)
 git config --local --get user.name
 git config --local --get user.email
 git config --local --get init.defaultBranch
