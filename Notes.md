@@ -48,6 +48,14 @@
 postgres=# ALTER USER postgres PASSWORD '<postgres-password>';
 ```
 
+## Accessing `psql` prompt from normal terminal session
+
+This command switches to the `postgres` system user on Linux for the duration of the `psql` prompt session.
+
+```
+sudo -u postgres psql
+```
+
 ## Postgres Commands inside `psql` prompt
 
 1. `\q` to quit prompt.
