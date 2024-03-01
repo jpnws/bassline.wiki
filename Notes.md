@@ -61,3 +61,19 @@ sudo -u postgres psql
 1. `\q` to quit prompt.
 2. `\l` to list all databases.
 3. `\c <db-name>` to switch DB to `<db-name>`.
+
+## Workaround for Prisma not working with Bun on WSL.
+
+https://github.com/oven-sh/bun/issues/5320#issuecomment-1730927088
+
+1. Ensure that you have node.js installed on WSL. Instructions at the top.
+2. Trust the Prisma client package, so it can execute `postinstall` scripts:
+
+`package.json`:
+```
+"trustedDependencies": [
+  "@prisma/client"
+],
+```
+
+3. Now, `bunx prisma` commands will work.
