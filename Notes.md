@@ -44,6 +44,6 @@
 2. `sudo service postgresql start
 3. `sudo -u postgres psql`
 
-```bash
+```
 postgres=# ALTER USER postgres PASSWORD '<postgres-password>';
 ```
