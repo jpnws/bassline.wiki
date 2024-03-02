@@ -110,3 +110,28 @@ https://github.com/oven-sh/bun/issues/5320#issuecomment-1730927088
 ```
 
 3. Now, `bunx prisma` commands will work.
+
+## Prisma Commands
+
+### Seeding DB
+
+Ensure that you have `prisma/seed.ts` file.
+Also, install `tsx` as a dev dependency.
+Then, have the following in `package.json`:
+```
+"prisma": {
+  "seed": "tsx prisma/seed.ts"
+}
+```
+
+`npx prisma db seed`
+
+### Resetting DB
+
+`npx prisma migrate reset`
+
+This will:
+- Drop the database
+- Create a new database
+- Apply all migrations
+- Generate the Prisma client
