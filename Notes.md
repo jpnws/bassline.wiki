@@ -162,4 +162,4 @@ This will:
 
 ### Migrating development DB
 
-`bunx prisma migrate db`
+`bunx prisma migrate dev`
