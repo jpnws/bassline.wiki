@@ -1,5 +1,29 @@
 # Notes
 
+## Installing and running development server on MacOS:
+
+1. Install postgres: `brew install postgresql@15`
+2. Start postgres: `sudo service postgresql start`
+3. Launch `psql` prompt: `sudo -u postgres psql`
+4. Set default password: 
+
+```
+postgres=# ALTER USER postgres PASSWORD 'password';
+```
+
+5. Create database:
+
+```
+postgres=# CREATE DATABASE discodb;
+```
+
+6. Install bun packages: `bun install`
+7. Migrate database: `bunx prisma migrate db` - to migrate and seed db.
+8. Start server: `bun dev`
+9. Navigate to: `localhost:8000/boards/1/posts`
+
+Expected: Seeded posts for board1.
+
 > Environment: WSL Ubuntu LTS v22
 
 ## Install git and configure basic things
