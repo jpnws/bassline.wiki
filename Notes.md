@@ -93,6 +93,7 @@ sudo -u postgres psql
 1. `\q` to quit prompt.
 2. `\l` to list all databases.
 3. `\c <db-name>` to switch DB to `<db-name>`.
+4. `\dt` to show all tables in db.
 
 ## Workaround for Prisma not working with Bun on WSL.
 
