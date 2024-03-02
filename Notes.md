@@ -124,14 +124,18 @@ Then, have the following in `package.json`:
 }
 ```
 
-`npx prisma db seed`
+`bunx prisma db seed`
 
 ### Resetting DB
 
-`npx prisma migrate reset`
+`bunx prisma migrate reset`
 
 This will:
 - Drop the database
 - Create a new database
 - Apply all migrations
 - Generate the Prisma client
+
+### Migrating development DB
+
+`bunx prisma migrate db`
