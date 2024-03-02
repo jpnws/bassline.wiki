@@ -163,3 +163,13 @@ This will:
 ### Migrating development DB
 
 `bunx prisma migrate dev`
+
+### Docker commands
+
+1. Create a docker image: `docker build -t <your-docker-img-name> .`
+2. Run the docker image: `docker run -dp 8000:3000 <your-docker-img-name>`
+    - `-d` is for detaching the image from terminal.
+    - `-p` is for port mapping.
+    - `8000` is the local port.
+    - `3000` is the container's port.
+
