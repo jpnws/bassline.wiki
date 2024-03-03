@@ -173,3 +173,15 @@ This will:
     - `8000` is the local port.
     - `3000` is the container's port.
 
+### Create app and DB on DigitalOcean
+
+1. Follow instructions in the link below to install `doctl` and generate API token.
+    - https://docs.digitalocean.com/reference/doctl/how-to/install/
+2. Once you have installed `doctl` and generated a token:
+    - Execute `doctl auth init` and follow the prompt to input your token.
+3. Validate that `doctl` is working: `doctl account get`.
+3. Create the app with `doctl` and `spec.yaml`:
+    - `doctl apps create --spec spec.yaml`
+4. Go to your GitHub account -> Settings -> Applications.
+    - Add DigitalOcean app and then allow your repo to be connected.
+
