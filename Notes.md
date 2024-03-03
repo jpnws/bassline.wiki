@@ -180,8 +180,28 @@ This will:
 2. Once you have installed `doctl` and generated a token:
     - Execute `doctl auth init` and follow the prompt to input your token.
 3. Validate that `doctl` is working: `doctl account get`.
-3. Create the app with `doctl` and `spec.yaml`:
-    - `doctl apps create --spec spec.yaml`
 4. Go to your GitHub account -> Settings -> Applications.
     - Add DigitalOcean app and then allow your repo to be connected.
+5. Create the app with `doctl` and `spec.yaml`:
+    - `doctl apps create --spec spec.yaml`
+
+### Do this whenever modifying `spec.yaml`.
+
+1. Retrieve app ID with command:
+
+    ```
+    doctl apps list --format ID
+    ```
+
+2. Set the APP_ID env:
+
+    ```
+    $env:APP_ID="<APP-ID>"
+    ```
+
+3. Update DigitalOcean's app with the updated spec:
+
+    ```
+    doctl apps update $env:APP_ID --spec spec.yaml
+    ```
 
