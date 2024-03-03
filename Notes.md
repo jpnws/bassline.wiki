@@ -19,9 +19,10 @@ postgres=# CREATE DATABASE discodb;
 
 6. `bun install`
 7. `bunx prisma migrate dev`
-8. `bunx prisma db seed`
-9. `bun dev`
-10. check `localhost:8000/boards/1/posts`
+9. `bunx prisma generate`
+10. `bunx prisma db seed`
+11. `bun dev`
+12. check `localhost:8000/boards/1/posts`
 
 > Environment: WSL Ubuntu LTS v22
 
