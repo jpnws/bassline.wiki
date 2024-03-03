@@ -193,15 +193,9 @@ This will:
     doctl apps list --format ID
     ```
 
-2. Set the APP_ID env:
+2. Update DigitalOcean's app with the updated spec (no quotes around app id):
 
     ```
-    $env:APP_ID="<APP-ID>"
-    ```
-
-3. Update DigitalOcean's app with the updated spec:
-
-    ```
-    doctl apps update $env:APP_ID --spec spec.yaml
+    doctl apps update <app-id> --spec spec.yaml
     ```
 
