@@ -17,12 +17,11 @@ postgres=# ALTER USER postgres PASSWORD 'password';
 postgres=# CREATE DATABASE discodb;
 ```
 
-6. Install bun packages: `bun install`
-7. Migrate database: `bunx prisma migrate db` - to migrate and seed db.
-8. Start server: `bun dev`
-9. Navigate to: `localhost:8000/boards/1/posts`
-
-Expected: Seeded posts for board1.
+6. `bun install`
+7. `bunx prisma migrate dev`
+8. `bunx prisma db seed`
+9. `bun dev`
+10. check `localhost:8000/boards/1/posts`
 
 > Environment: WSL Ubuntu LTS v22
 
