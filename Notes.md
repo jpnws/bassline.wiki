@@ -164,6 +164,8 @@ This will:
 
 `bunx prisma migrate dev`
 
+`bunx prisma migrate dev --name <migration-name>`
+
 ### Docker commands
 
 1. Create a docker image: `docker build -t <your-docker-img-name> .`
