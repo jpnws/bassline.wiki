@@ -96,9 +96,10 @@ git config --local --get init.defaultBranch
 
 ## Set up postgres
 
-1. `sudo apt install postgresql`
-2. `sudo service postgresql start`
-3. `sudo -u postgres psql`
+1. `sudo apt update`
+2. `sudo apt install postgresql`
+3. `sudo service postgresql start`
+4. `sudo -u postgres psql`
 
 ```
 postgres=# ALTER USER postgres PASSWORD '<postgres-password>';
